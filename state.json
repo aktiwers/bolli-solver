@@ -73,13 +73,14 @@
       "at": "2026-12-01T19:19:06.394Z"
     },
     "/s/player/05692067/tv-player-ias.vflset/tv-player-ias.js": {
-      "solver": "0.8.0",
-      "at": "2026-12-03T18:11:01.146Z"
+      "solver": "0.9.0",
+      "at": "2026-12-06T01:00:37.445Z",
+      "error": "Dynamic require of \"meriyah\" is not supported"
     },
     "/s/player/05692067/tv-player-ias-tcl.vflset/tv-player-ias-tcl.js": {
-      "solver": "0.8.0",
-      "at": "2026-12-03T18:11:01.849Z",
-      "error": "the solver found no n transform: no solutions: "
+      "solver": "0.9.0",
+      "at": "2026-12-06T01:00:37.456Z",
+      "error": "Dynamic require of \"meriyah\" is not supported"
     },
     "/s/player/4478f82b/tv-player-ias.vflset/tv-player-ias.js": {
       "solver": "0.8.0",
