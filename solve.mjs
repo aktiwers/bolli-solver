@@ -125,10 +125,25 @@ function fileOf(playerPath) {
 async function solver(tag) {
     const asset = async (name) => (await get('https://github.com/yt-dlp/ejs/releases/download/' + tag + '/' + name)).text();
     const [lib, core] = await Promise.all([asset('yt.solver.lib.min.js'), asset('yt.solver.core.js')]);
-    const ctx = vm.createContext({ console });
-    vm.runInContext(lib + '\nthis.meriyah = lib.meriyah; this.astring = lib.astring;', ctx);
+    // (from 0.9.0 its meriyah clones nodes with structuredClone, a host's global the bare context lacks)
+    const ctx = vm.createContext({ console, structuredClone });
+    // (0.8.0's lib is { meriyah, astring }; from 0.9.0 they lie one deeper, as { lib: { meriyah, astring } })
+    vm.runInContext(lib + '\nvar bundled = lib.meriyah ? lib : lib.lib; this.meriyah = bundled.meriyah; this.astring = bundled.astring;', ctx);
+    // (from 0.9.0 the core asks for meriyah and astring by require, a bundler's shim that throws where none is in
+    // scope, and is a module's exports with the solver as its default; 0.8.0 took them as globals and was the solver)
+    ctx.require = (name) => {
+        const got = name === 'meriyah' ? ctx.meriyah : name === 'astring' ? ctx.astring : undefined;
+        if (!got) {
+            throw new Error('the solver ' + tag + ' asks for ' + name + ', which its lib does not give');
+        }
+        return got;
+    };
     vm.runInContext(core + '\nthis.jsc = jsc;', ctx);
-    return ctx.jsc;
+    const jsc = typeof ctx.jsc === 'function' ? ctx.jsc : ctx.jsc && ctx.jsc.default;
+    if (typeof jsc !== 'function') {
+        throw new Error('the solver ' + tag + ' has no function to call');
+    }
+    return jsc;
 }
 
 /** The statement the solver adds at the end of the player script's closure to set _result.n (only it is parsed) */
