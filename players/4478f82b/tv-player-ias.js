@@ -1,4 +1,4 @@
-/* For YouTube's /s/player/4478f82b/tv-player-ias.vflset/tv-player-ias.js: its n transform as yt-dlp's solver 0.8.0 computes it (github.com/yt-dlp/ejs, Unlicense), made ES5 by github.com/aktiwers/bolli-solver */
+/* For YouTube's /s/player/4478f82b/tv-player-ias.vflset/tv-player-ias.js: its n transform as yt-dlp's solver 0.9.0 computes it (github.com/yt-dlp/ejs, Unlicense), made ES5 by github.com/aktiwers/bolli-solver */
 /* Built-ins the solver's code (with Babel's helpers) uses that old TVs (Chrome 38) lack; only where missing, and not
    enumerable, so the player script's own loops never meet them */
 (function () {
