@@ -1,9 +1,5 @@
 {
   "players": {
-    "/s/player/b559f50c/tv-player-ias.vflset/tv-player-ias.js": {
-      "solver": "0.8.0",
-      "at": "2026-11-17T14:26:49.307Z"
-    },
     "/s/player/983e9c18/tv-player-ias-tcl.vflset/tv-player-ias-tcl.js": {
       "solver": "0.8.0",
       "at": "2026-11-18T04:23:53.132Z",
@@ -89,6 +85,10 @@
       "solver": "0.9.0",
       "at": "2026-12-07T22:53:50.885Z",
       "error": "Dynamic require of \"meriyah\" is not supported"
+    },
+    "/s/player/65ba00d2/tv-player-ias.vflset/tv-player-ias.js": {
+      "solver": "0.9.0",
+      "at": "2026-12-08T08:13:26.019Z"
     }
   }
 }
