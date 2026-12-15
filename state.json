@@ -1,18 +1,5 @@
 {
   "players": {
-    "/s/player/6b3d0364/tv-player-ias.vflset/tv-player-ias.js": {
-      "solver": "0.8.0",
-      "at": "2026-11-19T21:36:52.103Z"
-    },
-    "/s/player/7f755914/tv-player-ias-tcl.vflset/tv-player-ias-tcl.js": {
-      "solver": "0.8.0",
-      "at": "2026-11-20T03:17:48.673Z",
-      "error": "the solver found no n transform: no solutions: "
-    },
-    "/s/player/7f755914/tv-player-ias.vflset/tv-player-ias.js": {
-      "solver": "0.8.0",
-      "at": "2026-11-24T00:52:47.190Z"
-    },
     "/s/player/b485e332/tv-player-ias.vflset/tv-player-ias.js": {
       "solver": "0.8.0",
       "at": "2026-11-24T00:52:48.627Z"
@@ -86,6 +73,18 @@
     "/s/player/b6fad11a/tv-player-ias-tcl.vflset/tv-player-ias-tcl.js": {
       "solver": "0.9.0",
       "at": "2026-12-11T03:30:55.212Z"
+    },
+    "/s/player/6a2b8527/tv-player-ias.vflset/tv-player-ias.js": {
+      "solver": "0.9.0",
+      "at": "2026-12-15T05:11:11.163Z"
+    },
+    "/s/player/6a2b8527/tv-player-ias-tcl.vflset/tv-player-ias-tcl.js": {
+      "solver": "0.9.0",
+      "at": "2026-12-15T05:11:13.504Z"
+    },
+    "/s/player/162e54eb/tv-player-ias-tcl.vflset/tv-player-ias-tcl.js": {
+      "solver": "0.9.0",
+      "at": "2026-12-15T05:11:15.832Z"
     }
   }
 }
